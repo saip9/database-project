@@ -1,0 +1,21 @@
+Player_tag,Player_name,Clan_tag,Collection_level,Arena
+#P001,KnightRider,#C001,8,Training Camp
+#P002,ArcherAce,#C002,15,Goblin Stadium
+#P003,RoyalGuard,#C003,22,Bone Pit
+#P004,ElixirMaster,#C004,29,Barbarian Bowl
+#P005,GoblinScout,#C005,36,P.E.K.K.A's Playhouse
+#P006,DragonTamer,#C001,43,Royal Arena
+#P007,KnightRider,#C002,50,Training Camp
+#P008,O'Brien,#C003,57,Goblin Stadium
+#P009,Rey Niño,#C004,64,Bone Pit
+#P010,"Scout, Jr.",#C005,6,Barbarian Bowl
+#P011,"Archer ""Ace""",#C001,13,P.E.K.K.A's Playhouse
+#P012,NightKnight,#C002,20,Royal Arena
+#P013,PixelWizard,#C003,27,Training Camp
+#P014,CastleBuilder,#C004,34,Goblin Stadium
+#P015,RiverRogue,#C005,41,Bone Pit
+#P016,SoloKnight,#C001,48,Barbarian Bowl
+#P017,NewPlayer,#C002,0,P.E.K.K.A's Playhouse
+#P018,ArenaExplorer,,62,Royal Arena
+#P019,CardCollector,,4,Training Camp
+#P020,QuietArcher,,11,Goblin Stadium

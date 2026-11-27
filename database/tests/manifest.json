@@ -1,0 +1,58 @@
+{
+  "database": "clash_royale",
+  "data_kind": "synthetic_demo_fixtures_not_live_game_data",
+  "tables": {
+    "CLAN": {
+      "file": "data/clan.csv",
+      "columns": [
+        "Clan_tag",
+        "Clan_name",
+        "Clan_score"
+      ],
+      "expected_rows": 6
+    },
+    "CARD": {
+      "file": "data/card.csv",
+      "columns": [
+        "Card_id",
+        "Card_name",
+        "Rarity",
+        "Elixir_cost",
+        "Max_evolution_level"
+      ],
+      "expected_rows": 16
+    },
+    "PLAYER": {
+      "file": "data/player.csv",
+      "columns": [
+        "Player_tag",
+        "Player_name",
+        "Clan_tag",
+        "Collection_level",
+        "Arena"
+      ],
+      "expected_rows": 20
+    },
+    "BATTLE": {
+      "file": "data/battle.csv",
+      "columns": [
+        "Player_tag",
+        "Battle_time",
+        "elixir_Leaked",
+        "Arena",
+        "Game_Mode",
+        "Opponent_tag"
+      ],
+      "expected_rows": 40
+    },
+    "PLAYER_TO_CARD": {
+      "file": "data/player_to_card.csv",
+      "columns": [
+        "Player_tag",
+        "Card_id"
+      ],
+      "expected_rows": 120
+    }
+  },
+  "total_rows": 202
+}
