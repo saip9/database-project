@@ -1,0 +1,17 @@
+Card_id,Card_name,Rarity,Elixir_cost,Max_evolution_level
+1001,Knight,Common,3,1
+1002,Archers,Common,3,1
+1003,Giant,Rare,5,0
+1004,Fireball,Rare,4,0
+1005,Mini P.E.K.K.A,Rare,4,0
+1006,Skeletons,Common,1,1
+1007,Musketeer,Rare,4,0
+1008,Goblin Barrel,Epic,3,0
+1009,Baby Dragon,Epic,4,0
+1010,Zap,Common,2,1
+1011,Hog Rider,Rare,4,0
+1012,Valkyrie,Rare,4,1
+1013,The Log,Legendary,2,0
+1014,Princess,Legendary,3,0
+1015,Archer Queen,Champion,5,0
+1016,Test Training Card,Common,0,0

@@ -1,0 +1,238 @@
+{
+  "checked_at_utc": "2026-11-27T05:06:30.947777+00:00",
+  "database": "clash_royale",
+  "runtime_status": "PASS",
+  "tests": [
+    {
+      "test": "exactly five base tables",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "all tables use InnoDB (rollback safety)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CLAN exact CSV readback",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CARD exact CSV readback",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "PLAYER exact CSV readback",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "BATTLE exact CSV readback",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "PLAYER_TO_CARD exact CSV readback",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "all five primary keys match submitted schema",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CARD.Card_name has a unique index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "five foreign keys and their actions match taskC.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "BATTLE timestamp retains milliseconds",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "all 20 players survive the clan LEFT JOIN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "three players can have no clan",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "one clan has no players",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "five players can have no cards",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "player names are not incorrectly unique",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "unknown opponents remain NULL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "player-card JOIN returns 120 ownership rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject duplicate player tag",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject duplicate card name",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing clan reference",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing battle owner",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing battle opponent",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing card owner",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing card reference",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject NULL player name",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject NULL primary key",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject negative clan score",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject negative collection level",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject negative elixir cost",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject negative evolution level",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject negative leaked elixir via CHECK",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject duplicate battle composite key",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject duplicate ownership composite key",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "deleting clan clears membership without deleting player",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "deleting player cascades owned battles and cards, preserves opponent history",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "deleting opponent clears Opponent_tag",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "deleting card cascades ownership only",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "updating clan tag cascades to player",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "updating player tag cascades all three references",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "updating card ID cascades to ownership",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CLAN exact CSV readback after rollback tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CARD exact CSV readback after rollback tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "PLAYER exact CSV readback after rollback tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "BATTLE exact CSV readback after rollback tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "PLAYER_TO_CARD exact CSV readback after rollback tests",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "mysql_version": "8.4.13"
+}

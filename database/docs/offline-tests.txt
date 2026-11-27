@@ -1,0 +1,36 @@
+test_column_mismatch (test_offline.FixtureTests.test_column_mismatch) ... ok
+test_csv_header_guard (test_offline.FixtureTests.test_csv_header_guard) ... ok
+test_csv_line_endings_guard (test_offline.FixtureTests.test_csv_line_endings_guard) ... ok
+test_decimal_overflow (test_offline.FixtureTests.test_decimal_overflow) ... ok
+test_duplicate_card_name (test_offline.FixtureTests.test_duplicate_card_name) ... ok
+test_duplicate_composite_key (test_offline.FixtureTests.test_duplicate_composite_key) ... ok
+test_duplicate_primary_key (test_offline.FixtureTests.test_duplicate_primary_key) ... ok
+test_embedded_control_character (test_offline.FixtureTests.test_embedded_control_character) ... ok
+test_empty_nullable_foreign_keys (test_offline.FixtureTests.test_empty_nullable_foreign_keys) ... ok
+test_empty_required_fixture_field (test_offline.FixtureTests.test_empty_required_fixture_field) ... ok
+test_invalid_date (test_offline.FixtureTests.test_invalid_date) ... ok
+test_missing_battle_owner (test_offline.FixtureTests.test_missing_battle_owner) ... ok
+test_missing_card (test_offline.FixtureTests.test_missing_card) ... ok
+test_missing_card_owner (test_offline.FixtureTests.test_missing_card_owner) ... ok
+test_missing_clan (test_offline.FixtureTests.test_missing_clan) ... ok
+test_missing_opponent (test_offline.FixtureTests.test_missing_opponent) ... ok
+test_missing_timestamp_milliseconds (test_offline.FixtureTests.test_missing_timestamp_milliseconds) ... ok
+test_negative_decimal (test_offline.FixtureTests.test_negative_decimal) ... ok
+test_negative_unsigned_integer (test_offline.FixtureTests.test_negative_unsigned_integer) ... ok
+test_non_integer (test_offline.FixtureTests.test_non_integer) ... ok
+test_out_of_range_tinyint (test_offline.FixtureTests.test_out_of_range_tinyint) ... ok
+test_overlong_tag (test_offline.FixtureTests.test_overlong_tag) ... ok
+test_player_names_can_repeat (test_offline.FixtureTests.test_player_names_can_repeat) ... ok
+test_valid_fixtures (test_offline.FixtureTests.test_valid_fixtures) ... ok
+test_apostrophe_escape (test_offline.GeneratorTests.test_apostrophe_escape) ... ok
+test_backslash_uses_hex (test_offline.GeneratorTests.test_backslash_uses_hex) ... ok
+test_double_quote_preserved (test_offline.GeneratorTests.test_double_quote_preserved) ... ok
+test_generated_seed_matches_checked_in_file (test_offline.GeneratorTests.test_generated_seed_matches_checked_in_file) ... ok
+test_insert_literals_roundtrip_using_sqlite_only (test_offline.GeneratorTests.test_insert_literals_roundtrip_using_sqlite_only) ... ok
+test_mysql_option_file_escaping (test_offline.GeneratorTests.test_mysql_option_file_escaping) ... ok
+test_no_destructive_seed_statements (test_offline.GeneratorTests.test_no_destructive_seed_statements) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.063s
+
+OK
