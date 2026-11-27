@@ -1,7 +1,0 @@
-{
-  "checked_at_utc": "2026-11-27T04:44:40.493016+00:00",
-  "database": "clash_royale",
-  "runtime_status": "NOT_RUN",
-  "tests": [],
-  "error": "MySQL client not found. Install it or supply --mysql with the full executable path."
-}
