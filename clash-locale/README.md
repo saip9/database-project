@@ -34,3 +34,20 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## MySQL Setup
+
+Start a local MySQL server with `local_infile` enabled. If you already have
+a Docker container, start it with `docker start MYSQL_CONTAINER`.
+
+On a fresh MySQL instance, open the MySQL client from the `database/` folder
+with `--local-infile=1` and run:
+
+```sql
+SOURCE create.sql;
+SOURCE load.sql;
+```
+
+Copy `.env.example` to `.env.local` inside `clash-locale` and enter your
+local MySQL credentials. Use `clash_royale` as the database name. If using
+Docker, set `DB_PORT` to the published MySQL port.
