@@ -1,3 +1,4 @@
+import BrowseRecords from "@/components/BrowseRecords";
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
 
@@ -18,15 +19,7 @@ export default function Clans() {
                 </section>
 
                 <section className="card">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Tag</th>
-                                <th>Name</th>
-                                <th>Score</th>
-                            </tr>
-                        </thead>
-                    </table>
+                    <BrowseRecords entityName="clans" />
                 </section>
 
             </main>

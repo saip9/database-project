@@ -1,3 +1,4 @@
+import BrowseRecords from "@/components/BrowseRecords";
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
 
@@ -19,18 +20,7 @@ export default function Battles() {
                 </section>
 
                 <section className="card">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Player Tag</th>
-                                <th>Battle Time</th>
-                                <th>Elixir Leaked</th>
-                                <th>Arena</th>
-                                <th>Game Mode</th>
-                                <th>Opponent Tag </th>
-                            </tr>
-                        </thead>
-                    </table>
+                    <BrowseRecords entityName="battles" />
                 </section>
 
             </main>

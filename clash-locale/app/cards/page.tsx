@@ -1,3 +1,4 @@
+import BrowseRecords from "@/components/BrowseRecords";
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
 
@@ -19,17 +20,7 @@ export default function Cards() {
 </section>
 
 <section className="card">
-  <table>
-    <thead>
-      <tr>
-        <th>ID</th>
-        <th>Name</th>
-        <th>Rarity</th>
-        <th>Elixir</th>
-        <th>Level </th>
-      </tr>
-    </thead>
-  </table>
+  <BrowseRecords entityName="cards" />
 </section>
 
 </main>
