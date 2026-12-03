@@ -6,7 +6,7 @@ export async function GET(req: NextRequest) {
   const tag  = req.nextUrl.searchParams.get("tag") ?? "";
 
   // vulnerable
-  const sql = `SELECT * FROM players WHERE name='${name}' AND tag='${tag}'`;
+  const sql = `SELECT * FROM PLAYER WHERE Player_name='${name}' AND Player_tag='${tag}'`;
 
   try {
     const [rows] = await db.query(sql);

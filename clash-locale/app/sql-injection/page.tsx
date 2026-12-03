@@ -13,7 +13,7 @@ export default function SqlInjection() {
   async function search(e: React.SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     const qs = new URLSearchParams({ name, tag });
-    const res = await fetch(`/api/sqli/${mode}?${qs}`);
+    const res = await fetch(`/sql-injection/${mode}?${qs}`);
     setOut(await res.json());
   }
 
