@@ -120,3 +120,11 @@ footer {
   padding-right: 10px;
 }
 
+
+.admin-field {
+  display: contents;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
