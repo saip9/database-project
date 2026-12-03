@@ -11,6 +11,7 @@ export default function Header() {
                     <Link href="/clans/">Clans</Link>
                     <Link href="/cards/">Cards</Link>
                     <Link href="/battles/">Battles</Link>
+                    <Link href="/sql-injection/">SQL Injection</Link>
                     <Link style={{ marginLeft: 'auto' }} href="/admin/">Admin</Link>
 
 
