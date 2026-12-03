@@ -6,7 +6,7 @@ export async function GET(req: NextRequest) {
   const tag  = req.nextUrl.searchParams.get("tag") ?? "";
 
   // uses prepared statements to prevent SQL injection attacks
-  const sql = "SELECT * FROM players WHERE name = ? AND tag = ?";
+  const sql = "SELECT * FROM PLAYER WHERE Player_name = ? AND Player_tag = ?";
 
   try {
     const [rows] = await db.execute(sql, [name, tag]);
