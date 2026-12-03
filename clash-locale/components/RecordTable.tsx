@@ -5,11 +5,12 @@ type Props = {
     entityName: string;
     records: RecordData[];
     disabled?: boolean;
+    emptyMessage?: string;
     onEdit?: (record: RecordData) => void;
     onDelete?: (record: RecordData) => void;
 };
 
-export default function RecordTable({ entityName, records, disabled, onEdit, onDelete }: Props) {
+export default function RecordTable({ entityName, records, disabled, onEdit, onDelete, emptyMessage = "No records found." }: Props) {
     const entity = entities[entityName];
     const actions = Boolean(onEdit || onDelete);
 
@@ -46,7 +47,7 @@ export default function RecordTable({ entityName, records, disabled, onEdit, onD
                     ))}
                     {records.length === 0 && (
                         <tr><td colSpan={entity.fields.length + Number(actions)} className="empty">
-                            No records found.
+                            {emptyMessage}
                         </td></tr>
                     )}
                 </tbody>

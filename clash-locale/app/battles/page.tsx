@@ -7,21 +7,7 @@ export default function Battles() {
         <div>
             <Header />
             <main>
-                <section className="card">
-                    <h2>Battles</h2>
-                    <form>
-                        <input id="search" type="text" placeholder="Search battle by player tag" />
-                        <select>
-                            <option>Sort by Battle Time</option>
-                            <option>Sort by Elixir</option>
-                        </select>
-                        <button id="filter-button">Filter</button>
-                    </form>
-                </section>
-
-                <section className="card">
-                    <BrowseRecords entityName="battles" />
-                </section>
+                <BrowseRecords entityName="battles" />
 
             </main>
             <Footer />
